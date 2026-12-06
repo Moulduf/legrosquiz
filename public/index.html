@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Le Grand Quiz de Noël</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <div id="soundGate" class="sound-gate"><div class="gate-card"><div class="holly">✦ ❄ ✦</div><p class="eyebrow">UNE SOIRÉE • DES RÉPONSES • UN GRAND VAINQUEUR</p><h1>Le Grand Quiz<br><span>de Noël</span></h1><p>La musique démarre à ton premier clic.</p><button id="enterBtn" class="btn gold big">Entrer dans l'ambiance ♪</button></div></div>
+  <header class="topbar"><div class="brand">🎄 <span>LE GRAND QUIZ DE NOËL</span></div><div id="connectionStatus" class="status">Connexion…</div></header>
+  <main id="app" class="shell"><div class="loading">Préparation des guirlandes…</div></main>
+  <div id="toast" class="toast"></div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+LE GRAND QUIZ DE NOËL
+====================
+
+INSTALLATION
+1. Installer Node.js (version LTS) : https://nodejs.org/
+2. Extraire tout le dossier sur l'ordinateur qui servira d'écran principal.
+3. Double-cliquer sur DEMARRER.bat.
+4. Sur l'ordinateur organisateur, ouvrir http://localhost:3000/host
+5. Les joueurs scannent le QR code affiché à l'écran. Tous les appareils doivent être sur le même Wi-Fi.
+6. Si Windows demande une autorisation réseau pour Node.js, autoriser le réseau privé.
+
+FONCTIONNEMENT
+- L'organisateur configure les noms, la durée de vote et les questions.
+- Un jeu de démonstration de 35 questions est fourni. Il est modifiable dans l'éditeur JSON de la page organisateur.
+- Chaque question doit avoir six propositions. Chaque proposition est liée à un auteur, ce qui alimente le classement final.
+- Les joueurs sélectionnent une réponse puis appuient sur VALIDER MON VOTE. Un vote validé ne peut pas être modifié.
+- Le compte à rebours avant chaque question dure 5 secondes.
+- Le vote se ferme automatiquement dès que tous les joueurs connectés ont voté. Le chronomètre configuré sert de limite de secours. Mettre 0 pour désactiver la limite.
+- Résultats révélés progressivement sur l'écran organisateur.
+- Deux pauses automatiques sont prévues vers un tiers et deux tiers du quiz.
+- Les sons personnalisés se chargent sur l'ordinateur organisateur et sont joués selon l'auteur de la proposition choisie.
+- La musique et les jingles sont générés par le navigateur. Les navigateurs bloquent parfois l'audio automatique : cliquer sur « Entrer dans l'ambiance » pour lancer la bande-son.
+
+PERSONNALISER LES QUESTIONS
+Dans la page organisateur, le grand champ JSON contient les questions. Chaque entrée suit cette structure :
+{
+  "theme": "Talents / compétences",
+  "text": "Qui pourrait... ?",
+  "options": [
+    { "text": "Proposition A", "author": "Théo" },
+    { "text": "Proposition B", "author": "Emma" },
+    { "text": "Proposition C", "author": "Bastien" },
+    { "text": "Proposition D", "author": "Lola" },
+    { "text": "Proposition E", "author": "Henri" },
+    { "text": "Proposition F", "author": "Patricia" }
+  ]
+}
+Les noms des auteurs doivent correspondre exactement aux noms dans la liste des participants.
+Tu peux exporter/importer le JSON pour conserver tes questions.
+
+IMPORTANT
+Le quiz fonctionne sur le réseau Wi-Fi local. Il n'est pas publié sur Internet. L'ordinateur organisateur doit rester allumé et la fenêtre noire du serveur doit rester ouverte pendant la partie.
+Le jeu de démonstration remplace les anciennes questions personnalisées qui n'étaient pas récupérables depuis les anciens liens de partage. Colle tes questions d'origine dans l'éditeur JSON pour retrouver exactement ton quiz.
